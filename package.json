@@ -1,0 +1,20 @@
+{
+  "name": "pocket-gridiron",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @pg/client",
+    "server": "npm start -w @pg/server",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && npm run build -w @pg/client",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^24",
+    "vitest": "^4.0.0"
+  }
+}
