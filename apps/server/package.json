@@ -1,0 +1,12 @@
+{
+  "name": "@pg/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.ts"
+  },
+  "dependencies": {
+    "@pg/game-core": "*",
+    "@pg/protocol": "*"
+  }
+}
